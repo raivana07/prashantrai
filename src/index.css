@@ -53,3 +53,42 @@ input {
   mask-composite: exclude;
   pointer-events: none;
 }
+
+.brand-icon-button {
+  transform: translate3d(0, 0, 0);
+}
+
+.brand-icon-button:hover,
+.brand-icon-button:focus-visible {
+  transform: translate3d(0, -6px, 0);
+}
+
+@keyframes brandIconFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .brand-icon-button {
+    animation: brandIconFloat 2.8s ease-in-out infinite;
+  }
+
+  .brand-icon-button:nth-child(2) {
+    animation-delay: 0.25s;
+  }
+
+  .brand-icon-button:nth-child(3) {
+    animation-delay: 0.5s;
+  }
+
+  .brand-icon-button:active {
+    animation-play-state: paused;
+    transform: translate3d(0, -4px, 0);
+  }
+}

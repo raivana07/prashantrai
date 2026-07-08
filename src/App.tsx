@@ -197,7 +197,7 @@ function App() {
             key={label}
             type="button"
             aria-label={label}
-            className="liquid-glass rounded-full p-4 text-white/80 transition-all hover:bg-white/5 hover:text-white"
+            className="brand-icon-button liquid-glass rounded-full p-4 text-white/80 transition-all hover:bg-white/5 hover:text-white"
           >
             <Icon size={20} aria-hidden="true" />
           </button>
