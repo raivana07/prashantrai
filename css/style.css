@@ -14926,19 +14926,11 @@ body > footer {
   }
 
   #resume-section .edu-card,
-  #resume-section #page-2 .exp-card {
-    opacity: 1 !important;
-    transform: none !important;
-    filter: none !important;
-  }
-
+  #resume-section #page-2 .exp-card,
   #resume-section #page-5 .platform-card {
     opacity: 1 !important;
-    filter: none !important;
-  }
-
-  #resume-section #page-5 .platform-card:not(.platform-float) {
     transform: none !important;
+    filter: none !important;
   }
 
   #resume-section #page-1 .edu-card {
@@ -14996,23 +14988,13 @@ body > footer {
     html.is-ios #resume-section.resume-tabs-ready .page.active .edu-card,
     html.is-ios #resume-section.resume-tabs-ready .page.active .exp-card,
     html.is-ios #resume-section.resume-tabs-ready .page.active .mini-card,
+    html.is-ios #resume-section.resume-tabs-ready .page.active .platform-card,
     html.is-ios #resume-section.resume-tabs-ready .page.active .cert-section {
       display: revert;
       opacity: 1 !important;
       visibility: visible !important;
       transform: none !important;
       filter: none !important;
-    }
-
-    html.is-ios #resume-section.resume-tabs-ready .page.active .platform-card {
-      display: revert;
-      opacity: 1 !important;
-      visibility: visible !important;
-      filter: none !important;
-    }
-
-    html.is-ios #resume-section.resume-tabs-ready .page.active .platform-card:not(.platform-float) {
-      transform: none !important;
     }
 
     html.is-ios #resume-section #page-1.page.active .edu-card,
